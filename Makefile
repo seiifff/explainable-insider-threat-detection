@@ -3,10 +3,10 @@
 help:
 	@echo "make install     - install dependencies"
 	@echo "make synthetic   - generate small CERT-shaped test data into data/raw"
-	@echo "make phase1      - build the labelled per-user-per-day feature table"
+	@echo "make phase1      - legacy phase script (needs compatibility repair)"
 	@echo "make verify      - rebuild and assert the output is byte-identical"
-	@echo "make phase2      - train + cross-validate RF and IF, write results"
-	@echo "make phase3      - SHAP/LIME explanations, stability, figures"
+	@echo "make phase2      - legacy phase script (needs compatibility repair)"
+	@echo "make phase3      - legacy phase script (needs compatibility repair)"
 	@echo "make dashboard   - launch the Streamlit analyst dashboard"
 	@echo "make check       - print a summary of the built feature table"
 	@echo "make clean       - remove interim and processed artefacts"
@@ -41,3 +41,4 @@ check:
 clean:
 	rm -rf data/interim/* data/processed/* logs/*.log models/*.joblib outputs/*
 	find . -name '__pycache__' -type d -exec rm -rf {} +
+
