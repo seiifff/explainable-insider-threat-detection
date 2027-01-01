@@ -1,0 +1,12 @@
+# Pinned for reproducibility (NFR4). Verified against Python 3.12.
+# On Python 3.11 these versions also resolve; adjust only if pip reports a conflict.
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+shap==0.52.0
+lime==0.2.0.1
+matplotlib==3.10.8
+streamlit==1.60.0
+joblib==1.5.3
+pyarrow==24.0.0
+pytest==9.1.1

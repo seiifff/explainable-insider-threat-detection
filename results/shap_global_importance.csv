@@ -1,0 +1,23 @@
+# data_provenance: CERT_R4.2
+feature,mean_abs_shap
+z_device_vs_role,0.0861925379461167
+n_device_connect,0.07297547152827341
+z_email_vs_role,0.04206579976083687
+n_email_attachments,0.03500272482727769
+z_file_vs_role,0.030891967234122047
+n_email_ext_recipients,0.029419977713847165
+n_file_to_removable,0.02906460400228343
+z_logon_vs_role,0.027487887816135266
+z_afterhours_vs_role,0.026815289489587397
+last_activity_hour,0.02100254982570424
+activity_span_hours,0.019720571607350364
+n_file_access,0.0192860576835819
+frac_after_hours,0.018327083519571227
+first_activity_hour,0.013553010958617169
+n_email_sent,0.012760962147765719
+n_logon,0.010860289197636153
+n_afterhours_logon,0.008325761471146732
+n_logoff,0.0031553661397782204
+is_weekend,0.001785907580405871
+n_distinct_pc,0.0013893320051168738
+n_http,0.0

@@ -1,0 +1,13 @@
+{
+  "users_total_in_ldap": 1000,
+  "malicious_users_retained": 70,
+  "normal_users_sampled": 230,
+  "users_working_set": 300,
+  "rows_logon": 245435,
+  "rows_device": 109427,
+  "rows_file": 115814,
+  "rows_email": 690115,
+  "rows_http": 0,
+  "provenance": "CERT_R4.2",
+  "http_mode": "skip"
+}
